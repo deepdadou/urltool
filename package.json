@@ -1,0 +1,11 @@
+{
+  "name": "@mazhu/urltool",
+  "version": "1.0.0",
+  "description": "A colorful CLI tool for URL parsing, encoding/decoding, base64, status checks, URL extraction, and header inspection",
+  "bin": {
+    "urltool": "src/index.js"
+  },
+  "keywords": ["url", "cli", "encode", "decode", "base64", "parse", "shorten", "headers"],
+  "author": "mazhu",
+  "license": "MIT"
+}
